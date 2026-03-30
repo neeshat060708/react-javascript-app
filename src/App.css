@@ -1,0 +1,90 @@
+div {
+  padding: 20px;
+}
+
+h1{
+  color: rgb(45, 149, 240);
+}
+.container {
+
+  display: flex;
+  justify-content: center;
+  background-color: dodgerblue;
+  align-items: center;
+  padding: 10px;
+  height: 50px;
+  width: 30px;
+  
+  
+}
+
+
+
+
+.form{
+  background-color: rgb(195, 230, 230);
+  padding: 14px;
+  border-radius: 50px;
+  box-shadow: 0px,4px,6px, rgba(0,0,0,0.1);
+  width: 500px;
+  text-align: center;
+}
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+/*
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.counter {
+  font-size: 5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.increment {
+  background-color: #4caf50;
+}
+
+.reset {
+  background-color: #607d8b;
+}
+
+.decrement {
+  background-color: #f44336;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}*/
